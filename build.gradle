@@ -1,0 +1,61 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '7.0.40'
+    id 'net.minecraftforge.renamer' version '1.1.8'
+}
+
+group = 'clearwaterglass'
+version = '1.0.0+forge-1.20.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+}
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+}
+
+dependencies {
+    implementation minecraft.dependency('net.minecraftforge:forge:1.20.1-47.4.29')
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+tasks.named('jar', Jar) {
+    archiveClassifier = 'unobfuscated'
+    manifest.attributes('MixinConfigs': 'clear_water_glass.mixins.json')
+    from('LICENSE') { into 'META-INF' }
+}
+
+renamer.mappings.from minecraft.dependency.toSrgFile
+renamer.enableMixinRefmaps {
+    config 'clear_water_glass.mixins.json'
+    refMap = 'clear_water_glass.refmap.json'
+}
+renamer.classes(tasks.named('jar', Jar)) {
+    archiveClassifier = ''
+    mappings renamer.mixin.generatedMappings
+}
+
+tasks.named('assemble') {
+    dependsOn tasks.named('renameJar')
+}
+
+sourceSets {
+    visualQa {
+        compileClasspath += sourceSets.main.compileClasspath
+    }
+}
+
+tasks.register('visualQaJar', Jar) {
+    archiveBaseName = 'clear_water_glass_qa'
+    archiveClassifier = 'unobfuscated'
+    from sourceSets.visualQa.output
+    from('LICENSE') { into 'META-INF' }
+}
+
+renamer.classes(tasks.named('visualQaJar', Jar)) {
+    archiveClassifier = ''
+}

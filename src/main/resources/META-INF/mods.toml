@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+clientSideOnly = true
+
+[[mods]]
+modId = "clear_water_glass"
+version = "1.0.0"
+displayName = "Clear Water Glass"
+description = "Makes water clearer when viewed through nearby glass."
+
+[[dependencies.clear_water_glass]]
+modId = "forge"
+mandatory = true
+versionRange = "[47.4.29,48)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.clear_water_glass]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "CLIENT"

@@ -1,0 +1,123 @@
+[
+  {
+    "function": "cwg_qa:shot/01_glass",
+    "label": "普通玻璃",
+    "position": [
+      0.5,
+      85,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 3
+  },
+  {
+    "function": "cwg_qa:shot/02_panes",
+    "label": "含水玻璃板",
+    "position": [
+      64.5,
+      85,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 3
+  },
+  {
+    "function": "cwg_qa:shot/03_stained",
+    "label": "青色染色玻璃",
+    "position": [
+      128.5,
+      85,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 3
+  },
+  {
+    "function": "cwg_qa:shot/04_layers",
+    "label": "三层透明方块",
+    "position": [
+      192.5,
+      85,
+      -8.5
+    ],
+    "yaw": 0,
+    "pitch": 3
+  },
+  {
+    "function": "cwg_qa:shot/05_large",
+    "label": "大型水族箱",
+    "position": [
+      256.5,
+      87,
+      -17.5
+    ],
+    "yaw": 0,
+    "pitch": 5
+  },
+  {
+    "function": "cwg_qa:shot/06_fish",
+    "label": "玻璃后鳕鱼、鲑鱼和热带鱼",
+    "position": [
+      336.5,
+      85,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 3
+  },
+  {
+    "function": "cwg_qa:shot/07_open",
+    "label": "无玻璃开放水面",
+    "position": [
+      416.5,
+      94,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 28
+  },
+  {
+    "function": "cwg_qa:shot/08_submerged",
+    "label": "直接潜水",
+    "position": [
+      416.5,
+      84,
+      1.5
+    ],
+    "yaw": 0,
+    "pitch": 0
+  },
+  {
+    "function": "cwg_qa:shot/09_window",
+    "label": "水下基地区分内外的观察窗",
+    "position": [
+      496.5,
+      84,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 0
+  },
+  {
+    "function": "cwg_qa:shot/10_warm",
+    "label": "暖水海洋色玻璃观察窗",
+    "position": [
+      560.5,
+      85,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 3
+  },
+  {
+    "function": "cwg_qa:shot/10_swamp",
+    "label": "沼泽水色玻璃观察窗",
+    "position": [
+      624.5,
+      85,
+      -7.5
+    ],
+    "yaw": 0,
+    "pitch": 3
+  }
+]

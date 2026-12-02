@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "clearwaterglass.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "clear_water_glass.refmap.json",
+  "client": ["LevelRendererMixin"],
+  "injectors": {"defaultRequire": 0}
+}

@@ -1,0 +1,149 @@
+gamerule doDaylightCycle false
+gamerule doWeatherCycle false
+gamerule doMobSpawning false
+gamerule randomTickSpeed 0
+gamerule sendCommandFeedback true
+time set 6000
+weather clear
+fill -7 81 0 7 81 12 minecraft:smooth_quartz
+fill -7 82 12 7 91 12 minecraft:dark_prismarine
+fill -7 82 1 -7 91 11 minecraft:smooth_quartz
+fill 7 82 1 7 91 11 minecraft:smooth_quartz
+fill -7 82 0 7 91 0 minecraft:glass
+fill -6 82 1 6 90 11 minecraft:water
+fill -6 81 2 6 81 2 minecraft:sea_lantern
+fill -6 81 5 6 81 5 minecraft:cyan_concrete
+fill -6 81 8 6 81 8 minecraft:orange_concrete
+fill -1 83 11 -1 86 11 minecraft:sea_lantern
+fill 1 83 11 1 86 11 minecraft:magenta_concrete
+fill -2 84 -9 2 84 -7 minecraft:smooth_stone
+fill 57 81 0 71 81 12 minecraft:smooth_quartz
+fill 57 82 12 71 91 12 minecraft:dark_prismarine
+fill 57 82 1 57 91 11 minecraft:smooth_quartz
+fill 71 82 1 71 91 11 minecraft:smooth_quartz
+fill 57 82 0 71 91 0 minecraft:glass_pane[east=true,west=true,waterlogged=true]
+fill 58 82 1 70 90 11 minecraft:water
+fill 58 81 2 70 81 2 minecraft:sea_lantern
+fill 58 81 5 70 81 5 minecraft:cyan_concrete
+fill 58 81 8 70 81 8 minecraft:orange_concrete
+fill 63 83 11 63 86 11 minecraft:sea_lantern
+fill 65 83 11 65 86 11 minecraft:magenta_concrete
+fill 62 84 -9 66 84 -7 minecraft:smooth_stone
+fill 121 81 0 135 81 12 minecraft:smooth_quartz
+fill 121 82 12 135 91 12 minecraft:dark_prismarine
+fill 121 82 1 121 91 11 minecraft:smooth_quartz
+fill 135 82 1 135 91 11 minecraft:smooth_quartz
+fill 121 82 0 135 91 0 minecraft:cyan_stained_glass
+fill 122 82 1 134 90 11 minecraft:water
+fill 122 81 2 134 81 2 minecraft:sea_lantern
+fill 122 81 5 134 81 5 minecraft:cyan_concrete
+fill 122 81 8 134 81 8 minecraft:orange_concrete
+fill 127 83 11 127 86 11 minecraft:sea_lantern
+fill 129 83 11 129 86 11 minecraft:magenta_concrete
+fill 126 84 -9 130 84 -7 minecraft:smooth_stone
+fill 185 81 0 199 81 12 minecraft:smooth_quartz
+fill 185 82 12 199 91 12 minecraft:dark_prismarine
+fill 185 82 1 185 91 11 minecraft:smooth_quartz
+fill 199 82 1 199 91 11 minecraft:smooth_quartz
+fill 185 82 0 199 91 0 minecraft:glass
+fill 186 82 1 198 90 11 minecraft:water
+fill 186 81 2 198 81 2 minecraft:sea_lantern
+fill 186 81 5 198 81 5 minecraft:cyan_concrete
+fill 186 81 8 198 81 8 minecraft:orange_concrete
+fill 191 83 11 191 86 11 minecraft:sea_lantern
+fill 193 83 11 193 86 11 minecraft:magenta_concrete
+fill 185 82 -2 199 91 -2 minecraft:glass
+fill 185 82 -4 199 91 -4 minecraft:light_blue_stained_glass
+fill 190 84 -10 194 84 -8 minecraft:smooth_stone
+fill 232 81 0 280 81 31 minecraft:smooth_quartz
+fill 232 82 31 280 94 31 minecraft:dark_prismarine
+fill 232 82 1 232 94 30 minecraft:smooth_quartz
+fill 280 82 1 280 94 30 minecraft:smooth_quartz
+fill 232 82 0 280 94 0 minecraft:glass
+fill 233 82 1 279 93 30 minecraft:water
+fill 233 81 2 279 81 2 minecraft:sea_lantern
+fill 233 81 5 279 81 5 minecraft:cyan_concrete
+fill 233 81 8 279 81 8 minecraft:orange_concrete
+fill 255 83 30 255 86 30 minecraft:sea_lantern
+fill 257 83 30 257 86 30 minecraft:magenta_concrete
+fill 254 86 -19 258 86 -17 minecraft:smooth_stone
+fill 329 81 0 343 81 12 minecraft:smooth_quartz
+fill 329 82 12 343 91 12 minecraft:dark_prismarine
+fill 329 82 1 329 91 11 minecraft:smooth_quartz
+fill 343 82 1 343 91 11 minecraft:smooth_quartz
+fill 329 82 0 343 91 0 minecraft:glass
+fill 330 82 1 342 90 11 minecraft:water
+fill 330 81 2 342 81 2 minecraft:sea_lantern
+fill 330 81 5 342 81 5 minecraft:cyan_concrete
+fill 330 81 8 342 81 8 minecraft:orange_concrete
+fill 335 83 11 335 86 11 minecraft:sea_lantern
+fill 337 83 11 337 86 11 minecraft:magenta_concrete
+summon minecraft:cod 333.5 85 4.5 {Tags:["cwg_qa"],NoAI:1b,PersistenceRequired:1b,Rotation:[90.0f,0.0f]}
+summon minecraft:salmon 336.5 86 6.5 {Tags:["cwg_qa"],NoAI:1b,PersistenceRequired:1b,Rotation:[90.0f,0.0f]}
+summon minecraft:tropical_fish 339.5 85 4.5 {Tags:["cwg_qa"],NoAI:1b,PersistenceRequired:1b,Variant:16778497,Rotation:[90.0f,0.0f]}
+fill 334 84 -9 338 84 -7 minecraft:smooth_stone
+fill 396 81 -4 436 81 23 minecraft:sand
+fill 396 82 -4 396 90 23 minecraft:stone
+fill 436 82 -4 436 90 23 minecraft:stone
+fill 397 82 -4 435 90 -4 minecraft:stone
+fill 397 82 23 435 90 23 minecraft:stone
+fill 397 82 -3 435 90 22 minecraft:water
+fill 398 81 7 434 81 7 minecraft:sea_lantern
+fill 398 81 15 434 81 15 minecraft:prismarine_bricks
+fill 415 84 17 417 87 17 minecraft:sea_lantern
+fill 414 83 0 418 83 2 minecraft:smooth_stone
+fill 414 93 -9 418 93 -7 minecraft:smooth_stone
+fill 489 81 0 503 81 12 minecraft:smooth_quartz
+fill 489 82 12 503 91 12 minecraft:dark_prismarine
+fill 489 82 1 489 91 11 minecraft:smooth_quartz
+fill 503 82 1 503 91 11 minecraft:smooth_quartz
+fill 489 82 0 503 91 0 minecraft:glass
+fill 490 82 1 502 90 11 minecraft:water
+fill 490 81 2 502 81 2 minecraft:sea_lantern
+fill 490 81 5 502 81 5 minecraft:cyan_concrete
+fill 490 81 8 502 81 8 minecraft:orange_concrete
+fill 495 83 11 495 86 11 minecraft:sea_lantern
+fill 497 83 11 497 86 11 minecraft:magenta_concrete
+fill 489 83 -13 503 83 -1 minecraft:stone_bricks
+fill 489 91 -13 503 91 -1 minecraft:stone_bricks
+fill 489 84 -13 489 90 -1 minecraft:stone_bricks
+fill 503 84 -13 503 90 -1 minecraft:stone_bricks
+fill 489 84 -13 503 90 -13 minecraft:stone_bricks
+fill 487 84 -12 488 92 0 minecraft:water
+fill 504 84 -12 505 92 0 minecraft:water
+fill 489 92 -12 503 93 0 minecraft:water
+fill 486 83 -13 486 93 0 minecraft:stone
+fill 506 83 -13 506 93 0 minecraft:stone
+fill 486 83 -14 506 93 -14 minecraft:stone
+fill 487 83 -13 488 83 0 minecraft:stone
+fill 504 83 -13 505 83 0 minecraft:stone
+fill 487 83 1 505 93 1 minecraft:stone replace minecraft:air
+setblock 496 90 -6 minecraft:sea_lantern
+fill 553 81 0 567 81 12 minecraft:smooth_quartz
+fill 553 82 12 567 91 12 minecraft:dark_prismarine
+fill 553 82 1 553 91 11 minecraft:smooth_quartz
+fill 567 82 1 567 91 11 minecraft:smooth_quartz
+fill 553 82 0 567 91 0 minecraft:glass
+fill 554 82 1 566 90 11 minecraft:water
+fill 554 81 2 566 81 2 minecraft:sea_lantern
+fill 554 81 5 566 81 5 minecraft:cyan_concrete
+fill 554 81 8 566 81 8 minecraft:orange_concrete
+fill 559 83 11 559 86 11 minecraft:sea_lantern
+fill 561 83 11 561 86 11 minecraft:magenta_concrete
+fill 617 81 0 631 81 12 minecraft:smooth_quartz
+fill 617 82 12 631 91 12 minecraft:dark_prismarine
+fill 617 82 1 617 91 11 minecraft:smooth_quartz
+fill 631 82 1 631 91 11 minecraft:smooth_quartz
+fill 617 82 0 631 91 0 minecraft:glass
+fill 618 82 1 630 90 11 minecraft:water
+fill 618 81 2 630 81 2 minecraft:sea_lantern
+fill 618 81 5 630 81 5 minecraft:cyan_concrete
+fill 618 81 8 630 81 8 minecraft:orange_concrete
+fill 623 83 11 623 86 11 minecraft:sea_lantern
+fill 625 83 11 625 86 11 minecraft:magenta_concrete
+fillbiome 544 72 -15 575 100 15 minecraft:warm_ocean
+fillbiome 608 72 -15 639 100 15 minecraft:swamp
+fill 558 84 -9 562 84 -7 minecraft:smooth_stone
+fill 622 84 -9 626 84 -7 minecraft:smooth_stone
+setworldspawn 0 85 -8
+say CWG QA fixtures generated
